@@ -1,55 +1,71 @@
-<div align="center">
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Chakra+Petch&weight=700&size=22&color=00FF66&background=000000&width=650&height=60&pause=1000&center=true&vCenter=true&lines=root%40yuriDiniz11%3A~%23+Bem-vindo+ao+sistema!;root%40yuriDiniz11%3A~%23+Iniciando+conexao...+%E2%9A%A1;root%40yuriDiniz11%3A~%23+May+the+force+be+with+your+code..." alt="Typing SVG" />
-</a>
-
-### 👤 Sobre Mim
-
-**`Desenvolvedor Junior`**
-
-Me chamo Yuri, sou natural do Rio Grande do Sul e atualmente faço curso técnico em Desenvolvimento de Sistemas pelo SENAC-RS. Onde estou desenvolvendo minha lógica de programação em linguagem C, utilizo Linux no meu dia a dia. Busco estágio ou vaga júnior em TI.<br><br>
-Entrei de vez em TI quando precisei destravar um computador emprestado sem lembrar a senha. Dali vieram o interesse em segurança da informação e por programação!
-
- **`Foco atual`** 
-| *Trilha* |
-|---|
-| **Linguagem C:** Laços, vetores, matrizes e funções |
-| **Controle de versão:** Git e GitHub no dia a dia, com commits diários |
-| **Próximos estudos:** Python e banco de dados |
-
-**`Projetos`**
-
-| *Projeto* | *Descrição* |
-|---|---|
-| [logica8792](https://github.com/yuriDiniz11/logica8792) | Exercícios de aula em linguagem C |
-| [calculator](https://github.com/yuriDiniz11/calculator) | Calculadora em C com 4 versões |
-
-
-
-**`Contato`**
-
-| *Ferramenta* | *Link* |
-|---|---|
-| **LinkedIn** | [linkedin.com/in/yuridiniz11](https://www.linkedin.com/in/yuridiniz11) |
-| **E-mail** | [dinizyuri88@gmail.com](mailto:dinizyuri88@gmail.com) |
-   
----
-
-### 🛠️ Tecnologias & Ferramentas
-
-<img src="https://skillicons.dev/icons?i=c,kali,mint,linux,vscode,windows&theme=dark" alt="Tech Stack" />
-
----
-
-### 📊 Telemetria do Sistema
+# `YURI_DINIZ // DIGITAL LAB`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=yuriDiniz11&theme=dark&background=000000&border=00FF66&stroke=00FF66&ring=00FF66&fire=00FF66&currStreakNum=FFFFFF&sideNums=FFFFFF&sideTitle=00FF66&currStreakLabel=00FF66&hide_border=false" height="170" />
+  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00ff9c?style=flat-square&labelColor=101418" />
+  <img src="https://img.shields.io/badge/LOCATION-BRAZIL-00ff9c?style=flat-square&labelColor=101418" />
+  <img src="https://img.shields.io/badge/MODE-EXPLORATION-00ff9c?style=flat-square&labelColor=101418" />
 </p>
 
-<br>
+<p align="center">
+  <i>Understanding how things work. Building things that work.</i>
+</p>
+
+---
+
+### `01 // ABOUT THE OPERATOR`
+
+I'm Yuri, a Systems Development student from Brazil.
+
+My journey into technology comes from curiosity: understanding how systems work, exploring their limitations, and learning how to build things from scratch.
+
+I use Linux as my daily environment and I'm developing my foundations in programming, networking, and software engineering.
+
+I believe in learning by doing, questioning assumptions, and understanding the process — not just the result.
+
+### `02 // CURRENT OPERATIONS`
+
+- Developing a modular platform for FPV drone research and compatibility.
+- Studying programming fundamentals with C and Python.
+- Exploring Linux, networking, and information security.
+- Learning software architecture, Git, and collaborative development.
+- Experimenting with AI-assisted software development.
+
+### `03 // PROJECTS IN PROGRESS`
+
+| PROJECT | DESCRIPTION |
+|---|---|
+| [SystemFPV](https://github.com/yuriDiniz11/SystemFPV) | A modular platform to explore, build, and verify FPV drone compatibility. |
+| [Calculator](https://github.com/yuriDiniz11/calculator) | Programming fundamentals through a C calculator project. |
+| [Logic Studies](https://github.com/yuriDiniz11/logica8792) | Programming logic exercises in C. |
+
+### `04 // TECH STACK & ENVIRONMENT`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,c,python,git,github,vscode" />
+</p>
+
+**Currently exploring:**
+- Linux and command-line environments
+- Programming with C and Python
+- Networking fundamentals
+- Software development practices
+
+### `05 // BEYOND THE TERMINAL`
+
+FPV drones · Electronics · Graffiti · Visual culture · Philosophy
+
+Interested in technology, but equally interested in identity, creativity, and the way people understand the world.
+
+### `06 // CONNECT`
+
+[LinkedIn](https://www.linkedin.com/in/yuridiniz11) · [GitHub](https://github.com/yuriDiniz11)
+
+---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yuriDiniz11/yuriDiniz11/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
+  <code>BUILD // EXPERIMENT // UNDERSTAND // REBUILD</code>
+</p>
+
+<p align="center">
+  <sub>End of transmission_</sub>
 </p>

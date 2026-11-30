@@ -1,71 +1,77 @@
-# `YURI_DINIZ // DIGITAL LAB`
+ <div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00ff9c?style=flat-square&labelColor=101418" />
-  <img src="https://img.shields.io/badge/LOCATION-BRAZIL-00ff9c?style=flat-square&labelColor=101418" />
-  <img src="https://img.shields.io/badge/MODE-EXPLORATION-00ff9c?style=flat-square&labelColor=101418" />
-</p>
+<!-- IDENTIDADE -->
 
-<p align="center">
-  <i>Understanding how things work. Building things that work.</i>
-</p>
+<img src="https://img.shields.io/badge/YURI-11-00E5A8?style=for-the-badge&labelColor=080D14" />
 
----
+YURI DINIZ
 
-### `01 // ABOUT THE OPERATOR`
+<code>root@YURI-11:~# ./initialize.sh</code>
 
-I'm Yuri, a Systems Development student from Brazil.
+<img src="https://img.shields.io/badge/STATUS-EXPLORANDO-00E5A8?style=flat-square&labelColor=101820" />
+<img src="https://img.shields.io/badge/ENVIRONMENT-LINUX-00D9FF?style=flat-square&labelColor=101820" />
 
-My journey into technology comes from curiosity: understanding how systems work, exploring their limitations, and learning how to build things from scratch.
+<br>
 
-I use Linux as my daily environment and I'm developing my foundations in programming, networking, and software engineering.
+Desenvolvimento de Sistemas · Linux · Redes · FPV
 
-I believe in learning by doing, questioning assumptions, and understanding the process — not just the result.
+Explorar. Compreender. Construir.
 
-### `02 // CURRENT OPERATIONS`
+</div>
 
-- Developing a modular platform for FPV drone research and compatibility.
-- Studying programming fundamentals with C and Python.
-- Exploring Linux, networking, and information security.
-- Learning software architecture, Git, and collaborative development.
-- Experimenting with AI-assisted software development.
+<div align="center">
 
-### `03 // PROJECTS IN PROGRESS`
+01 // ÁREAS DE EXPLORAÇÃO
 
-| PROJECT | DESCRIPTION |
-|---|---|
-| [SystemFPV](https://github.com/yuriDiniz11/SystemFPV) | A modular platform to explore, build, and verify FPV drone compatibility. |
-| [Calculator](https://github.com/yuriDiniz11/calculator) | Programming fundamentals through a C calculator project. |
-| [Logic Studies](https://github.com/yuriDiniz11/logica8792) | Programming logic exercises in C. |
+<img src="https://img.shields.io/badge/SOFTWARE-00E5A8?style=flat-square&labelColor=101820" />
+<img src="https://img.shields.io/badge/NETWORKING-00D9FF?style=flat-square&labelColor=101820" />
+<img src="https://img.shields.io/badge/LINUX-00E5A8?style=flat-square&labelColor=101820" />
+<img src="https://img.shields.io/badge/FPV-00D9FF?style=flat-square&labelColor=101820" />
 
-### `04 // TECH STACK & ENVIRONMENT`
+</div>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,c,python,git,github,vscode" />
-</p>
+<div align="center">
 
-**Currently exploring:**
-- Linux and command-line environments
-- Programming with C and Python
-- Networking fundamentals
-- Software development practices
+02 // PROJETOS
 
-### `05 // BEYOND THE TERMINAL`
+SYSTEM_FPV
 
-FPV drones · Electronics · Graffiti · Visual culture · Philosophy
+Plataforma modular para pesquisa, montagem e verificação de compatibilidade de drones FPV.
 
-Interested in technology, but equally interested in identity, creativity, and the way people understand the world.
+SENTINEL
 
-### `06 // CONNECT`
+Projeto de experimentação e desenvolvimento na área de redes e segurança.
 
-[LinkedIn](https://www.linkedin.com/in/yuridiniz11) · [GitHub](https://github.com/yuriDiniz11)
+</div>
 
----
+<div align="center">
 
-<p align="center">
-  <code>BUILD // EXPERIMENT // UNDERSTAND // REBUILD</code>
-</p>
+03 // AMBIENTE DE DESENVOLVIMENTO
 
-<p align="center">
-  <sub>End of transmission_</sub>
-</p>
+<img src="https://skillicons.dev/icons?i=linux,c,python,git,github,vscode" />
+
+</div>
+
+<div align="center">
+
+04 // CONNECTION ESTABLISHED
+
+<a href="https://github.com/yuriDiniz11">
+  <img src="https://img.shields.io/badge/GITHUB-@yuriDiniz11-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=101820" />
+</a>
+
+<br><br>
+
+<code>BUILD // EXPERIMENT // UNDERSTAND // REBUILD</code>
+
+<br><br>
+
+CONTRIBUTION MATRIX
+
+<img src="https://raw.githubusercontent.com/yuriDiniz11/yuriDiniz11/output/github-contribution-grid-snake.svg" alt="Animação da cobrinha percorrendo o gráfico de contribuições" />
+
+<br>
+
+<sub>YURI // 11 — END OF TRANSMISSION_</sub>
+
+</div>

@@ -38,7 +38,7 @@ Entrei de vez em TI quando precisei destravar um computador emprestado sem lembr
 
 ### 🛠️ Tecnologias & Ferramentas
 
-<img src="https://skillicons.dev/icons?i=c,python,claude,chatGPT,mint,linux,vscode,windows&theme=dark" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=c,python,mint,linux,vscode,windows&theme=dark" alt="Tech Stack" />
 
 ---
 

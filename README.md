@@ -9,7 +9,6 @@
 | *Trilha* |
 |---|
 | **Linguagem C:** Laços, vetores, matrizes e funções |
-| **Controle de versão:** Git e GitHub no dia a dia, com commits diários |
 | **Próximos estudos:** Python e banco de dados |
 
 **`Projetos`**

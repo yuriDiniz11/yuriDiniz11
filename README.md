@@ -8,7 +8,7 @@
 
 ### 🛠️ Tecnologias & Ferramentas
 
-<img src="https://skillicons.dev/icons?i=c,python,mint,linux,vscode,windows&theme=dark" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=c,python,mint,linux,vscode,windows,postgresql&theme=dark" alt="Tech Stack" />
 
 ---
 

@@ -4,12 +4,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Chakra+Petch&weight=700&size=22&color=00FF66&background=000000&width=650&height=60&pause=1000&center=true&vCenter=true&lines=root%40yuriDiniz11%3A~%23+Bem-vindo+ao+sistema!;root%40yuriDiniz11%3A~%23+Iniciando+conexao...+%E2%9A%A1;root%40yuriDiniz11%3A~%23+May+the+force+be+with+your+code..." alt="Typing SVG" />
 </a>
 
-### 👤 Sobre Mim
-
-**`Desenvolvedor Junior`**
-
-Me chamo Yuri, sou natural do Rio Grande do Sul e atualmente faço curso técnico em Desenvolvimento de Sistemas pelo SENAC-RS. Onde estou desenvolvendo minha lógica de programação em linguagem C, utilizo Linux no meu dia a dia. Busco estágio ou vaga júnior em TI.<br><br>
-Entrei de vez em TI quando precisei destravar um computador emprestado sem lembrar a senha. Dali vieram o interesse em segurança da informação e por programação!
 
  **`Foco atual`** 
 | *Trilha* |

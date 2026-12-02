@@ -3,29 +3,6 @@
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=Chakra+Petch&weight=700&size=22&color=00FF66&background=000000&width=650&height=60&pause=1000&center=true&vCenter=true&lines=root%40yuriDiniz11%3A~%23+Bem-vindo+ao+sistema!;root%40yuriDiniz11%3A~%23+Iniciando+conexao...+%E2%9A%A1;root%40yuriDiniz11%3A~%23+May+the+force+be+with+your+code..." alt="Typing SVG" />
 </a>
-
-
- **`Foco atual`** 
-| *Trilha* |
-|---|
-| **Linguagem C:** Laços, vetores, matrizes e funções |
-| **Próximos estudos:** Python e banco de dados |
-
-**`Projetos`**
-
-| *Projeto* | *Descrição* |
-|---|---|
-| [logica8792](https://github.com/yuriDiniz11/logica8792) | Exercícios de aula em linguagem C |
-| [calculator](https://github.com/yuriDiniz11/calculator) | Calculadora em C com 4 versões |
-
-
-
-**`Contato`**
-
-| *Ferramenta* | *Link* |
-|---|---|
-| **LinkedIn** | [linkedin.com/in/yuridiniz11](https://www.linkedin.com/in/yuridiniz11) |
-| **E-mail** | [dinizyuri88@gmail.com](mailto:dinizyuri88@gmail.com) |
    
 ---
 
